@@ -310,6 +310,11 @@ body {
     margin-bottom: 16px;
 }
 
+.modal-comments:not(:empty) {
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+}
+
 .modal-comments p {
     margin-bottom: 8px;
 }
